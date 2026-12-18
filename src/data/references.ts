@@ -49,13 +49,12 @@ export const references: Reference[] = [
     domain: 'frank-handwerksservice.de',
     url: 'https://www.frank-handwerksservice.de/',
     shot: fhs,
-    headline: 'Platz 23 → Platz 2',
+    headline: 'Über 44.000 Impressionen',
     chips: ['Webseite', 'Google-Profil', 'Local SEO', 'Betreuung'],
     result:
-      'Für „Bautrocknung Neuss“ von Platz 23 auf Platz 2. Über 45.000 Impressionen in den letzten drei Monaten.',
+      'Über 44.000 Impressionen bei Google in drei Monaten (Stand Dezember 2026).',
     kpis: [
-      { value: '45.000+', label: 'Impressionen bei Google in drei Monaten' },
-      { value: '23 → 2', label: 'Platz bei Google für „Bautrocknung Neuss“' },
+      { value: '44.000+', label: 'Impressionen bei Google in drei Monaten (17.09. bis 16.12.2026)' },
     ],
   },
   {
