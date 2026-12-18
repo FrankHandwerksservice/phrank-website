@@ -29,14 +29,14 @@ export const references: Reference[] = [
     kicker: 'Leckortung und Bautrocknung, Neuss',
     cardMeta: 'Leckortung und Bautrocknung, Neuss · dein-trocknungsteam.de',
     domain: 'dein-trocknungsteam.de',
-    url: 'https://www.dein-trocknungsteam.de/',
+    url: 'https://dein-trocknungsteam.de/',
     shot: dtt,
     headline: 'Top 2 in Google Maps',
     chips: ['Webseite', 'Google-Profil', 'Local SEO'],
     result:
-      'Vorher in Google Maps nicht zu finden, heute unter den ersten zwei im Kartenbereich. Über 27.000 Impressionen in den letzten drei Monaten.',
+      'Vorher in Google Maps nicht zu finden, heute unter den ersten zwei im Kartenbereich. Über 26.000 Impressionen in drei Monaten (Stand Dezember 2026).',
     kpis: [
-      { value: '27.000+', label: 'Impressionen bei Google in drei Monaten' },
+      { value: '26.000+', label: 'Impressionen bei Google in drei Monaten' },
       { value: 'Top 2', label: 'im Kartenbereich bei Google Maps, vorher nicht sichtbar' },
     ],
   },

@@ -14,8 +14,14 @@ export const site = {
   region: 'Nordrhein-Westfalen',
   areaServed: ['Neuss', 'Grevenbroich', 'Düsseldorf', 'Dormagen', 'Kaarst', 'Rhein-Kreis Neuss'],
   description:
-    'Webseiten, Google-Profil und Local SEO für Betriebe vor Ort. Von Philipp Frank aus Grevenbroich, für Neuss, Düsseldorf und den Rhein-Kreis Neuss.',
+    'Webdesign, Google-Profil und Local SEO für Betriebe vor Ort. Von Philipp Frank aus Grevenbroich, für Neuss, Düsseldorf und den Rhein-Kreis Neuss.',
 };
+
+// Einzugsgebiet für strukturierte Daten: Städte und der Kreis
+export const areaLd = site.areaServed.map((name) => ({
+  '@type': name.includes('Kreis') ? 'AdministrativeArea' : 'City',
+  name,
+}));
 
 export const nav = [
   { href: '/#leistungen', label: 'Leistungen' },

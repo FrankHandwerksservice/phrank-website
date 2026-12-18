@@ -1,11 +1,13 @@
 ---
 import { services } from '../data/services';
+import { landings } from '../data/landing';
 ---
 <footer class="wrap foot">
   <div class="foot-row">
     <span>© {new Date().getFullYear()} phrank, Philipp Frank</span>
     <nav aria-label="Leistungen">
       {services.map((s) => <a href={`/leistungen/${s.slug}/`}>{s.name}</a>)}
+      {landings.map((l) => <a href={`/${l.slug}/`}>{l.name}</a>)}
     </nav>
     <nav aria-label="Rechtliches"><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></nav>
   </div>

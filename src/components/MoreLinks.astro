@@ -1,0 +1,17 @@
+---
+// Verlinkt alle Leistungs- und Suchseiten untereinander, die eigene Seite ausgenommen
+import { services } from '../data/services';
+import { landings } from '../data/landing';
+interface Props { current: string; }
+const { current } = Astro.props;
+const items = [
+  ...services.map((s) => ({ href: `/leistungen/${s.slug}/`, name: s.name, teaser: s.teaser })),
+  ...landings.map((l) => ({ href: `/${l.slug}/`, name: l.name, teaser: l.teaser })),
+].filter((i) => i.href !== current);
+---
+<section aria-labelledby="h-mehr">
+  <div class="sec-head"><h2 id="h-mehr">Passt gut <span class="outline">dazu.</span></h2></div>
+  <div class="more-svc">
+    {items.map((o) => <a href={o.href}><b>{o.name}</b><span>{o.teaser}</span></a>)}
+  </div>
+</section>
