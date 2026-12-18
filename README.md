@@ -2,7 +2,7 @@
 
 Webseite von phrank (Philipp Frank): Webseiten und Local SEO für Betriebe vor Ort.
 
-Gebaut mit [Astro](https://astro.build), gehostet bei IONOS (Deploy Now).
+Gebaut mit [Astro](https://astro.build), gehostet bei Hostinger. Jeder Push auf `main` geht automatisch online. Domain und E-Mail liegen bei IONOS.
 
 ## Lokal starten
 
@@ -27,8 +27,8 @@ Bei Referenzen können `before` (Ausgangslage), `work` (Umsetzung) und `quote` (
 
 ## Livegang
 
-1. In [IONOS Deploy Now](https://ionos.space) ein Projekt aus diesem Repo anlegen: Paket **Starter**, Build-Befehl `npm run build`, Ausgabeordner `dist`. Deploy Now legt seine Workflow-Dateien selbst im Repo an.
-2. **Domain:** In Deploy Now `phrank.io` verbinden. Da die Domain im selben IONOS-Konto liegt, setzt IONOS die DNS-Einträge selbst. Die MX-Einträge für hello@phrank.io bleiben unverändert.
+1. Bei Hostinger eine Node.js-Web-App aus diesem Repo anlegen: Preset Astro, Build-Befehl `npm run build`, Ausgabeordner `dist`.
+2. **Domain:** `phrank.io` in Hostinger verbinden und bei IONOS den A-Eintrag (`@`) sowie den CNAME (`www`) setzen. Die MX-Einträge bleiben unverändert.
 3. **Formular:** Bei [Formward](https://formward.eu) ein Formular anlegen, Benachrichtigung an hello@phrank.io, `https://phrank.io` als erlaubte Herkunft eintragen, DPA im Dashboard akzeptieren. Die Formular-ID in `src/data/site.ts` bei `formAction` eintragen.
-4. **Auftragsverarbeitung:** AV-Vertrag im IONOS-Kundenkonto abschließen.
+4. **Auftragsverarbeitung:** AV-Vertrag mit Hostinger (Teil der Hostinger-Bedingungen) ablegen.
 5. Danach die Seite in der [Google Search Console](https://search.google.com/search-console) anmelden und `https://phrank.io/sitemap-index.xml` einreichen.

@@ -1,4 +1,4 @@
-# Apache-Einstellungen für IONOS
+# Apache-Einstellungen für Hostinger
 
 ErrorDocument 404 /404.html
 
