@@ -79,7 +79,7 @@ export const landings: Landing[] = [
     visual: 'phone',
     intro: {
       heading: 'Drei Fragen,',
-      outline: 'sofort beantwortet.',
+      outline: 'eine Seite.',
       paragraphs: [
         'Tagsüber klingelt das Telefon auf der Baustelle, abends schreibst du Angebote. Für die Webseite bleibt da keine Zeit.',
         'Deine Kunden sitzen derweil mit einem Problem zu Hause und suchen auf dem Handy. Sie vergleichen zwei oder drei Betriebe und rufen den an, bei dem sie am schnellsten finden, was sie brauchen.',
