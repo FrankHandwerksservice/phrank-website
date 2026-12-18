@@ -223,26 +223,10 @@ details p{color:var(--muted);padding-bottom:var(--s3);max-width:60ch}
 /* Kontakt */
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5cqi,96px);align-items:start}
 .contact>*{min-width:0}
-.direct{margin-top:var(--s4);display:grid;gap:var(--s2)}
-.direct span{display:flex;gap:.7rem;align-items:center;font-size:1.15rem;font-weight:600}
-.direct svg{color:var(--marker)}
-.direct a{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center}
-.direct a:hover{text-decoration-color:var(--marker)}
-form{display:grid;gap:var(--s2);background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,3cqi,40px)}
-.field{display:grid;gap:6px}
-.field label{font-size:.95rem;font-weight:600}
-.req{color:var(--marker)}
-input,select,textarea{font:inherit;font-size:1rem;min-height:52px;padding:.8rem 1rem;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);width:100%;transition:border-color var(--fast)}
-input:focus,select:focus,textarea:focus{border-color:var(--marker);outline:none}
-input::placeholder,textarea::placeholder{color:#6E717C}
-input[aria-invalid="true"]{border-color:var(--pin)}
-.err{font-size:.92rem;font-weight:600;color:#FF8F92}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2);align-items:start}
-.form-note{font-size:.9rem;color:var(--muted)}
-.status{font-weight:600;color:var(--marker);min-height:1.6em}
-.btn[aria-busy="true"]{opacity:.7;cursor:progress}
+.contact-card{display:grid;gap:var(--s2);background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,3cqi,40px)}
+.contact-card .btn{width:100%;min-height:60px;font-size:1.1rem}
+.contact-note{font-size:.95rem;color:var(--muted);margin-top:var(--s1,8px)}
 @container site (max-width:860px){.contact{grid-template-columns:1fr}}
-@container site (max-width:480px){.row2{grid-template-columns:1fr}}
 
 /* Fuß */
 .foot{border-top:1px solid var(--line);padding-top:var(--s5)}

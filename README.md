@@ -29,6 +29,6 @@ Bei Referenzen können `before` (Ausgangslage), `work` (Umsetzung) und `quote` (
 
 1. Bei Hostinger eine Node.js-Web-App aus diesem Repo anlegen: Preset Astro, Build-Befehl `npm run build`, Ausgabeordner `dist`.
 2. **Domain:** `phrank.io` in Hostinger verbinden und bei IONOS den A-Eintrag (`@`) sowie den CNAME (`www`) setzen. Die MX-Einträge bleiben unverändert.
-3. **Formular:** Bei [Formward](https://formward.eu) ein Formular anlegen, Benachrichtigung an hello@phrank.io, `https://phrank.io` als erlaubte Herkunft eintragen, DPA im Dashboard akzeptieren. Die Formular-ID in `src/data/site.ts` bei `formAction` eintragen.
+3. **Kontakt:** Kein Formular. Anfragen kommen per WhatsApp, Telefon und E-Mail (`src/components/Contact.astro`, Daten in `src/data/site.ts`).
 4. **Auftragsverarbeitung:** AV-Vertrag mit Hostinger (Teil der Hostinger-Bedingungen) ablegen.
 5. Danach die Seite in der [Google Search Console](https://search.google.com/search-console) anmelden und `https://phrank.io/sitemap-index.xml` einreichen.

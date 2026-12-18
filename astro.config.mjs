@@ -7,6 +7,6 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { inlineStylesheets: 'always' },
   integrations: [
-    sitemap({ filter: (page) => !page.includes('/danke/') }),
+    sitemap(),
   ],
 });

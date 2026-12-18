@@ -6,8 +6,6 @@ export const site = {
   phone: '01578 5119191',
   phoneIntl: '+4915785119191',
   whatsapp: 'https://wa.me/4915785119191',
-  // Formward (EU-Formulardienst): Endpunkt aus dem Formward-Dashboard
-  formAction: 'https://forms.formward.eu/f/25b092aa-3a86-4876-bedb-7353dab54079',
   street: 'Im Erftgrund 4',
   zip: '41516',
   city: 'Grevenbroich',
