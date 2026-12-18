@@ -1,6 +1,6 @@
 # phrank.io – Regeln für Änderungen
 
-- Astro-Seite, IONOS Deploy Now baut und veröffentlicht automatisch bei jedem Push auf `main`.
+- Astro-Seite, Hostinger baut und veröffentlicht automatisch bei jedem Push auf `main`. Kein Kontaktformular, nur WhatsApp, Telefon und E-Mail.
 - **Nichts ohne Freigabe von Philipp auf `main`.** Entwürfe auf einen eigenen Zweig, Bilder zeigen, Freigabe abwarten.
 - SEO-Ziel: lokal (Grevenbroich, Neuss, Rhein-Kreis). Startseite = Webdesign/Local SEO Grevenbroich, `/webdesign-neuss/` = Neuss. Keine zwei Seiten auf denselben Suchbegriff.
 - Neue Suchseite: in `src/data/landing.ts` eintragen, dann verlinkt sie sich selbst (Startseite, Fuß, Block „Passt gut dazu“, Sitemap). Adresse beginnt mit `webdesign-`, sonst die Prüfung in `scripts/seo-pruefen.mjs` erweitern. Jede Seite braucht eigenen Inhalt und eine eigene Ansicht, kein Text mit ausgetauschtem Ortsnamen.
