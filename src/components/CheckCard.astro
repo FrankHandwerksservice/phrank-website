@@ -1,0 +1,17 @@
+---
+import Icon from './Icon.astro';
+const rows = [
+  ['Anrufen mit einem Tipp', 'Nummer steht nur im Impressum'],
+  ['Leistungen auf eigenen Seiten', 'Alles steht auf einer Seite'],
+  ['Google-Profil vollständig', 'Letztes Foto ist zwei Jahre alt'],
+];
+---
+<figure class="checkcard" aria-label="Beispiel für das Ergebnis eines kostenlosen Checks mit drei Verbesserungen">
+  <p class="cc-top"><span>Dein Check</span><span>Beispiel</span></p>
+  <p class="cc-name">Café am Markt, Neuss</p>
+  <ol>
+    {rows.map(([t, d], i) => <li><span class="cc-nr" aria-hidden="true">{i + 1}</span><span><b>{t}</b><small>{d}</small></span></li>)}
+  </ol>
+  <p class="cc-ok"><Icon name="check" />Öffnungszeiten stimmen überall überein</p>
+  <figcaption>Betrieb und Ergebnis sind frei erfunden</figcaption>
+</figure>

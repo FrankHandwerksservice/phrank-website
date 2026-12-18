@@ -20,10 +20,10 @@ export const services: Service[] = [
     slug: 'webseite',
     name: 'Webseite',
     more: 'Mehr zur Webseite',
-    title: 'Webseite erstellen lassen für Betriebe vor Ort | phrank',
+    title: 'Website erstellen lassen für lokale Betriebe | phrank',
     description:
       'Schnelle Webseiten für lokale Betriebe: für das Handy gebaut, in unter einer Sekunde geladen, ohne Cookie-Banner. Von Philipp Frank aus Grevenbroich.',
-    h1: 'Deine neue Webseite.',
+    h1: 'Webseite erstellen lassen.',
     lead: 'Schnell, für das Handy gebaut und so aufgebaut, dass Google versteht, was du anbietest und wo.',
     teaser:
       'Modern, für das Handy gebaut und in unter einer Sekunde geladen. Mit Speisekarte oder Leistungen, Öffnungszeiten und einem Knopf zum Anrufen.',
@@ -51,10 +51,10 @@ export const services: Service[] = [
     slug: 'google-profil',
     name: 'Google-Profil',
     more: 'Mehr zum Google-Profil',
-    title: 'Google-Unternehmensprofil einrichten und pflegen | phrank',
+    title: 'Google-Unternehmensprofil optimieren lassen | phrank',
     description:
       'Dein Schaufenster in Google und Google Maps: Ich richte dein Google-Unternehmensprofil vollständig ein und halte es aktuell, für mehr Anrufe und Anfragen.',
-    h1: 'Dein Google-Profil.',
+    h1: 'Google-Unter&shy;nehmens&shy;profil optimieren.',
     lead: 'Dein Schaufenster in Google und Google Maps. Oft das Erste, was Kunden von dir sehen, noch vor deiner Webseite.',
     teaser:
       'Dein Schaufenster in Google und Google Maps. Komplett eingerichtet, mit Fotos, passenden Kategorien und regelmäßigen Beiträgen.',
@@ -82,10 +82,10 @@ export const services: Service[] = [
     slug: 'local-seo',
     name: 'Local SEO',
     more: 'Mehr zu Local SEO',
-    title: 'Local SEO: lokal bei Google gefunden werden | phrank',
+    title: 'Local SEO für Neuss, Grevenbroich, Düsseldorf | phrank',
     description:
       'Local SEO für Betriebe in Neuss, Grevenbroich, Düsseldorf und Umgebung: oben stehen, wenn in deiner Gegend jemand sucht, was du anbietest.',
-    h1: 'Local SEO.',
+    h1: 'Local SEO für Neuss und Umgebung.',
     lead: 'Damit du oben stehst, wenn in deiner Gegend jemand sucht, was du anbietest.',
     teaser:
       'Damit du bei Suchen wie „Elektriker Neuss“ oben stehst. Mit Einträgen in Branchenverzeichnissen und eigenen Seiten für Leistungen und Orte.',
@@ -112,10 +112,10 @@ export const services: Service[] = [
     slug: 'betreuung',
     name: 'Betreuung',
     more: 'Mehr zur Betreuung',
-    title: 'Monatliche Betreuung für Webseite und Google-Profil | phrank',
+    title: 'Website-Betreuung und Google-Profil-Pflege | phrank',
     description:
       'Ich bleibe jeden Monat dran: Google-Profil pflegen, Platzierungen messen, Änderungen auf Zuruf und ein Monatsbericht ohne Fachchinesisch.',
-    h1: 'Betreuung.',
+    h1: 'Website-Betreuung, jeden Monat.',
     lead: 'Sichtbar werden ist kein einmaliges Projekt. Ich bleibe jeden Monat dran, damit du es nicht musst.',
     teaser:
       'Jeden Monat dranbleiben: Profil pflegen, Platzierungen messen und dir in einem kurzen Bericht zeigen, was sich getan hat.',

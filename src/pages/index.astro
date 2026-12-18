@@ -7,6 +7,7 @@ import RefCard from '../components/RefCard.astro';
 import Faq from '../components/Faq.astro';
 import Contact from '../components/Contact.astro';
 import { services } from '../data/services';
+import { landings } from '../data/landing';
 import { references } from '../data/references';
 import portrait from '../assets/philipp-frank.jpg';
 
@@ -40,16 +41,16 @@ const faqLd = {
 const branchen = ['Restaurants', 'Bars', 'Handwerk', 'Apotheken', 'Cafés', 'Läden', 'Friseure', 'Praxen'];
 ---
 <Base
-  title="phrank | Webseiten und Local SEO für Betriebe vor Ort"
-  description="Gefunden werden. Lokal. Schnelle Webseiten, gepflegtes Google-Profil und Local SEO für Betriebe in Neuss, Grevenbroich, Düsseldorf und Umgebung."
+  title="Webdesign & Local SEO in Grevenbroich und Neuss | phrank"
+  description="Webdesign, Google-Profil und Local SEO für Betriebe in Grevenbroich, Neuss, Düsseldorf und Umgebung. Ein Ansprechpartner, kostenloser Check."
   jsonLd={[faqLd]}
 >
-  <main class="wrap">
+  <main>
+  <div class="wrap">
     <section class="hero" aria-labelledby="h-hero">
       <div class="hero-grid">
         <div>
-          <p class="kicker"><span class="live-dot" aria-hidden="true"></span>Webseiten und Local SEO für Betriebe vor Ort</p>
-          <h1 id="h-hero">Gefunden <span class="l2">werden. <span class="hl">Lokal.</span></span></h1>
+          <h1 id="h-hero"><span class="kicker"><span class="live-dot" aria-hidden="true"></span>Webdesign und Local SEO in Grevenbroich und Neuss</span> Gefunden <span class="l2">werden. <span class="hl">Lokal.</span></span></h1>
           <p class="lead">Wenn jemand in deiner Gegend nach dem sucht, was du anbietest, sollst du ganz oben stehen. Ich baue dir eine schnelle Webseite, pflege dein Google-Profil und bleibe jeden Monat dran. Für jeden Betrieb, der vor Ort gefunden werden will.</p>
           <div class="actions">
             <a class="btn btn-marker" href="#kontakt">Kostenlosen Check anfragen</a>
@@ -66,7 +67,7 @@ const branchen = ['Restaurants', 'Bars', 'Handwerk', 'Apotheken', 'Cafés', 'Lä
       <div class="stat" role="listitem"><b>24 h</b><span>bis zu meiner Antwort</span></div>
       <div class="stat" role="listitem"><b>1</b><span>Ansprechpartner, und zwar ich</span></div>
     </div>
-  </main>
+  </div>
 
   <div class="ticker" id="ticker">
     <div class="track" aria-hidden="true">
@@ -78,7 +79,7 @@ const branchen = ['Restaurants', 'Bars', 'Handwerk', 'Apotheken', 'Cafés', 'Lä
     </button>
   </div>
 
-  <main class="wrap">
+  <div class="wrap">
     <section id="leistungen" aria-labelledby="h-leist">
       <div class="sec-head">
         <h2 id="h-leist">Was ich <span class="outline">für dich</span> mache.</h2>
@@ -95,6 +96,7 @@ const branchen = ['Restaurants', 'Bars', 'Handwerk', 'Apotheken', 'Cafés', 'Lä
           </div>
         ))}
       </div>
+      <p class="near"><span>Schau auch hier:</span>{landings.map((l) => <a href={`/${l.slug}/`}>{l.name}</a>)}</p>
     </section>
 
     <section id="probleme" aria-labelledby="h-emp">
@@ -169,6 +171,7 @@ const branchen = ['Restaurants', 'Bars', 'Handwerk', 'Apotheken', 'Cafés', 'Lä
 
     <Faq items={faqs} />
     <Contact />
+  </div>
   </main>
 </Base>
 

@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Faq from '../components/Faq.astro';
+import CtaBand from '../components/CtaBand.astro';
+import MoreLinks from '../components/MoreLinks.astro';
+import CheckCard from '../components/CheckCard.astro';
+import PhoneMock from '../components/PhoneMock.astro';
+import { landings, type Landing } from '../data/landing';
+import { site, areaLd } from '../data/site';
+
+export function getStaticPaths() {
+  return landings.map((l) => ({ params: { landing: l.slug }, props: { l } }));
+}
+const { l } = Astro.props as { l: Landing };
+const url = `${site.url}/${l.slug}/`;
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'Service', name: l.name, serviceType: 'Webdesign', description: l.description, url, provider: { '@id': `${site.url}/#business` }, areaServed: areaLd },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Startseite', item: `${site.url}/` },
+    { '@type': 'ListItem', position: 2, name: l.name, item: url },
+  ] },
+];
+---
+<Base title={l.title} description={l.description} jsonLd={jsonLd}>
+  <main class="wrap">
+    <div class="page-hero land-hero">
+      <div>
+        <nav class="crumb" aria-label="Brotkrumen"><a href="/">Startseite</a><span aria-hidden="true">/</span><span aria-current="page">{l.name}</span></nav>
+        <p class="kicker">{l.kicker}</p>
+        <h1 class="long" set:html={l.h1} />
+        <p class="lead">{l.lead}</p>
+        <div class="actions">
+          <a class="btn btn-marker" href="/#kontakt">Kostenlosen Check anfragen</a>
+          <a class="btn btn-ghost" href={`tel:${site.phoneIntl}`}>Anrufen: {site.phone}</a>
+        </div>
+      </div>
+      {l.visual === 'check' ? <CheckCard /> : <PhoneMock />}
+    </div>
+
+    <section aria-labelledby="h-intro" style="padding-top:clamp(32px,5cqi,64px)">
+      <div class="split">
+        <h2 id="h-intro">{l.intro.heading} <span class="outline">{l.intro.outline}</span></h2>
+        <div class="prose">{l.intro.paragraphs.map((p) => <p set:html={p} />)}</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-punkte">
+      <div class="sec-head"><h2 id="h-punkte">{l.points.heading} <span class="outline">{l.points.outline}</span></h2></div>
+      <ul class="checks">
+        {l.points.items.map((c) => <li><span class="ps-ico"><Icon name="check" /></span><div><b>{c.title}</b><span>{c.text}</span></div></li>)}
+      </ul>
+    </section>
+
+    <section aria-labelledby="h-extra">
+      <div class="split">
+        <h2 id="h-extra">{l.extra.heading} <span class="outline">{l.extra.outline}</span></h2>
+        <div class="prose">{l.extra.paragraphs.map((p) => <p set:html={p} />)}</div>
+      </div>
+    </section>
+
+    <Faq items={l.faqs} />
+    <MoreLinks current={`/${l.slug}/`} />
+    <CtaBand title={l.cta.title} outline={l.cta.outline} />
+  </main>
+</Base>
